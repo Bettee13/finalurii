@@ -18,7 +18,7 @@ $oldInput = [
 ];
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['form_type'] ?? '') === 'contact') {
-    $result = handleContactForm($_POST, _DIR_ . '/storage/messages.json');
+    $result = handleContactForm($_POST, __DIR__ . '/storage/messages.json');
     $contactErrors = $result['errors'];
     $contactSuccess = $result['success'];
     $oldInput = $result['old'];
